@@ -1,4 +1,4 @@
-name: PS5 Restock Check
+name: Check
 on:
   schedule:
     - cron: "0 * * * *"   # ทุก 1 ชั่วโมง (ต้นชั่วโมง)
