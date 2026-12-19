@@ -33,8 +33,8 @@ def parse_prices(text):
     return [n for n in nums if 8000 <= n <= 30000]
 
 def check(page, item):
-    page.goto(item["url"], wait_until="networkidle", timeout=60000)
-    page.wait_for_timeout(3000)
+    page.goto(item["url"], wait_until="domcontentloaded", timeout=45000)
+    page.wait_for_timeout(4000)
     body = page.inner_text("body").lower()
     has_buy = any(w in body for w in BUY_WORDS)
     has_out = any(w in body for w in OUT_WORDS)
@@ -50,6 +50,9 @@ def main():
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
             "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"))
         page = ctx.new_page()
+        ctx.route("**/*", lambda route: route.abort()
+                  if route.request.resource_type in ("image", "media", "font")
+                  else route.continue_())
         for item in PRODUCTS:
             if item["url"].startswith("ใส่"):
                 continue
@@ -70,12 +73,14 @@ def main():
             state[key] = in_stock
             summary.append(f'{"✅" if in_stock else "❌"} {key}'
                            + (f' ({price:,})' if price else ''))
-        browser.close()
+         browser.close()
+
+    # สรุปสถานะวันละครั้ง ในรอบแรกหลัง 04:00 เวลาไทย
+    from datetime import datetime, timezone, timedelta
+    th_now = datetime.now(timezone(timedelta(hours=7)))
+    today = th_now.strftime("%Y-%m-%d")
+    if th_now.hour >= 4 and state.get("_last_summary") != today and summary:
+        notify("📋 สรุปสถานะ PS5 ประจำวัน\n" + "\n".join(summary))
+        state["_last_summary"] = today
+
     json.dump(state, open("state.json", "w"), ensure_ascii=False, indent=1)
-
-    from datetime import datetime, timezone
-    if datetime.now(timezone.utc).hour in (21, 22) and summary:
-        notify("📋 สรุปสถานะ PS5 รอบเช้า\n" + "\n".join(summary))
-
-if __name__ == "__main__":
-    main()
