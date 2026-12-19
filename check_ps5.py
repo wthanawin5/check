@@ -75,11 +75,11 @@ def main():
                            + (f' ({price:,})' if price else ''))
          browser.close()
 
-    # สรุปสถานะวันละครั้ง ในรอบแรกหลัง 04:00 เวลาไทย
+    # สรุปสถานะวันละครั้ง ในรอบแรกของวันใหม่ (หลังเที่ยงคืนเวลาไทย)
     from datetime import datetime, timezone, timedelta
     th_now = datetime.now(timezone(timedelta(hours=7)))
     today = th_now.strftime("%Y-%m-%d")
-    if th_now.hour >= 4 and state.get("_last_summary") != today and summary:
+    if state.get("_last_summary") != today and summary:
         notify("📋 สรุปสถานะ PS5 ประจำวัน\n" + "\n".join(summary))
         state["_last_summary"] = today
 
