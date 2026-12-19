@@ -5,15 +5,15 @@ TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 PRODUCTS = [
-    {"store": "Sony Store", "model": "PS5 Slim Disc",    "url": https://store.sony.co.th/th/products/ps5-console-e-disc-edition?utm_source=chatgpt.com, "max_price": 21000},
-    {"store": "Power Buy",  "model": "PS5 Slim Digital", "url": https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Digital-Edition-Game-Console-825-GB-CFI-2118-B01-310042?utm_source=chatgpt.com, "max_price": 19000},
-    {"store": "Power Buy",  "model": "PS5 Slim Disc",    "url": https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Ultra-HD-Blu-ray-Game-Console-1-TB-CFI-2118-A01-310040?utm_source=chatgpt.com, "max_price": 21000},
-    {"store": "Banana",     "model": "PS5 Slim Digital", "url": https://www.bnn.in.th/th/p/gaming-gear/console/playstation-0/sony-playstation-5-slim-digital-edition-4948872415903_zgkkyq?utm_source=chatgpt.com, "max_price": 19000},
-    {"store": "Banana",     "model": "PS5 Slim Disc",    "url": https://www.bnn.in.th/th/p/shop-by-brand-1/sony-playstation-5-slim-disc-edition-4948872415927_z966ng?utm_source=chatgpt.com, "max_price": 21000},
-    {"store": "HomePro",    "model": "PS5 Slim Digital", "url": https://www.homepro.co.th/m/p/1306436?lang=th&utm_source=chatgpt.com, "max_price": 19000},
-    {"store": "HomePro",    "model": "PS5 Slim Disc",    "url": https://www.homepro.co.th/m/p/1306437?utm_source=chatgpt.com, "max_price": 21000},
-    {"store": "JIB",        "model": "PS5 Slim Digital", "url": https://www.jib.co.th/web/product/readProduct/81740/1652/GAME-CONSOLE--เครื่องเล่นเกม--SONY-PLAYSTATION-5-SLIM-E-CHASSIS---825GB-DIGITAL-EDITION-CFI-2118-B01?utm_source=chatgpt.com, "max_price": 19000},
-    {"store": "JIB",        "model": "PS5 Slim Disc",    "url": https://www.jib.co.th/web/product/readProduct/82892/x?utm_source=chatgpt.com, "max_price": 21000},
+    {"store": "Sony Store", "model": "PS5 Slim Disc",    "url": "https://store.sony.co.th/th/products/ps5-console-e-disc-edition", "max_price": 21000},
+    {"store": "Power Buy",  "model": "PS5 Slim Digital", "url": "https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Digital-Edition-Game-Console-825-GB-CFI-2118-B01-310042", "max_price": 19000},
+    {"store": "Power Buy",  "model": "PS5 Slim Disc",    "url": "https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Ultra-HD-Blu-ray-Game-Console-1-TB-CFI-2118-A01-310040", "max_price": 21000},
+    {"store": "Banana",     "model": "PS5 Slim Digital", "url": "https://www.bnn.in.th/th/p/gaming-gear/console/playstation-0/sony-playstation-5-slim-digital-edition-4948872415903_zgkkyq", "max_price": 19000},
+    {"store": "Banana",     "model": "PS5 Slim Disc",    "url": "https://www.bnn.in.th/th/p/shop-by-brand-1/sony-playstation-5-slim-disc-edition-4948872415927_z966ng", "max_price": 21000},
+    {"store": "HomePro",    "model": "PS5 Slim Digital", "url": "https://www.homepro.co.th/m/p/1306436?lang=th&utm_", "max_price": 19000},
+    {"store": "HomePro",    "model": "PS5 Slim Disc",    "url": "https://www.homepro.co.th/m/p/1306437", "max_price": 21000},
+    {"store": "JIB",        "model": "PS5 Slim Digital", "url": "https://www.jib.co.th/web/product/readProduct/81740/1652/GAME-CONSOLE--เครื่องเล่นเกม--SONY-PLAYSTATION-5-SLIM-E-CHASSIS---825GB-DIGITAL-EDITION-CFI-2118-B01", "max_price": 19000},
+    {"store": "JIB",        "model": "PS5 Slim Disc",    "url": "https://www.jib.co.th/web/product/readProduct/82892/x", "max_price": 21000},
 ]
 
 OUT_WORDS = ["xxxxxx"]
