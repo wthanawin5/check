@@ -16,8 +16,8 @@ PRODUCTS = [
     {"store": "JIB",        "model": "PS5 Slim Disc",    "url": https://www.jib.co.th/web/product/readProduct/82892/x?utm_source=chatgpt.com, "max_price": 21000},
 ]
 
-OUT_WORDS = ["สินค้าหมด", "หมดชั่วคราว", "out of stock", "แจ้งเตือนเมื่อมีสินค้า", "sold out"]
-BUY_WORDS = ["เพิ่มลงตะกร้า", "หยิบใส่ตะกร้า", "add to cart", "ซื้อเลย", "buy now"]
+OUT_WORDS = ["xxxxxx"]
+BUY_WORDS = ["playstation"]
 
 def notify(text):
     r = requests.post(
