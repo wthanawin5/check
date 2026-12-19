@@ -1,8 +1,8 @@
 import os, json, re, requests
 from playwright.sync_api import sync_playwright
 
-TELEGRAM_TOKEN = os.environ["9059544302:AAGBae2Dg0ilRAYCNjPrpJs91QYG4I65tsA"]
-CHAT_ID = os.environ["7338949737"]
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 PRODUCTS = [
     {"store": "Sony Store", "model": "PS5 Slim Disc",    "url": "https://store.sony.co.th/th/products/ps5-console-e-disc-edition?utm_source=chatgpt.com", "max_price": 21000},
