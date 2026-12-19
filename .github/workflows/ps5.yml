@@ -1,7 +1,7 @@
 name: PS5 Restock Check
 on:
   schedule:
-    - cron: "*/15 * * * *"   # ทุก 30 นาที (ถ้าเลือกทุกชั่วโมงใช้ "0 * * * *")
+    - cron: "0 * * * *"   # ทุก 1 ชั่วโมง (ต้นชั่วโมง)
   workflow_dispatch:
 permissions:
   contents: write
