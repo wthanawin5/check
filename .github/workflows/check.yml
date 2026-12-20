@@ -1,7 +1,7 @@
 name: Check
 on:
   schedule:
-    - cron: "*/30 * * * *"   # ทุก 1 ชั่วโมง (ต้นชั่วโมง)
+    - cron: "*/15 * * * *"   # ทุก 1 ชั่วโมง (ต้นชั่วโมง)
   workflow_dispatch:
 permissions:
   contents: write
