@@ -18,7 +18,7 @@ PRODUCTS = [
     {"store": "JIB",        "model": "PS5 Slim Disc",    "url": "https://www.jib.co.th/web/product/readProduct/82892/x", "max_price": 21000},
 ]
 
-OUT_WORDS = ["สินค้าหมด", "หมดชั่วคราว", "out of stock", "ตือนเมื่อมีสินค้า", "sold out",]
+OUT_WORDS = ["สินค้าหมด", "หมดชั่วคราว", "out of stock", "เตือนเมื่อมีสินค้า", "sold out",]
 BUY_WORDS = ["เพิ่มลงตะกร้า", "หยิบใส่ตะกร้า", "add to cart", "ซื้อเลย", "buy now", "ซื้อตอนนี้", "ใส่รถเข็น", "ซื้อสินค้า", "เพิ่มใส่รถเข็น"]
 # ===== หน้า collection ที่ต้องเฝ้า (สินค้าใหม่จะโผล่ที่นี่) =====
 COLLECTIONS = [
