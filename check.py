@@ -19,7 +19,7 @@ PRODUCTS = [
 ]
 
 OUT_WORDS = ["สินค้าหมด", "หมดชั่วคราว", "out of stock", "เตือนเมื่อมีสินค้า", "sold out",]
-BUY_WORDS = ["เพิ่มลงตะกร้า", "หยิบใส่ตะกร้า", "add to cart", "ซื้อเลย", "buy now", "ซื้อตอนนี้", "ใส่รถเข็น", "ซื้อสินค้า", "เพิ่มใส่รถเข็น"]
+BUY_WORDS = ["เพิ่มลงตะกร้า", "หยิบใส่ตะกร้า", "add to cart", "ซื้อเลย", "buy now", "ซื้อตอนนี้", "ใส่รถเข็น", "ซื้อสินค้า",]
 # ===== หน้า collection ที่ต้องเฝ้า (สินค้าใหม่จะโผล่ที่นี่) =====
 COLLECTIONS = [
     {"store": "Sony Store", "url": "https://store.sony.co.th/th/collections/console"},
