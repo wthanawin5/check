@@ -7,7 +7,8 @@ CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 
 # ===== แก้ตรงนี้: ใส่ URL จริงและราคาสูงสุดที่ยอมรับ =====
 PRODUCTS = [
-    {"store": "Sony Store", "model": "PS5 Slim Disc",    "url": "https://store.sony.co.th/th/products/ps5-console-e-disc-edition", "max_price": 21000},
+    {"store": "Sony Store", "model": "PS5 Slim Digital", "url": "https://store.sony.co.th/collections/console/products/playstation%C2%AE5-console-digital-e-chassis-cfi-2118-b01", "max_price": 19000},
+    {"store": "Sony Store", "model": "PS5 Slim Disc",    "url": "https://store.sony.co.th/collections/console/products/ps5-console-e-disc-edition", "max_price": 21000},
     {"store": "Power Buy",  "model": "PS5 Slim Digital", "url": "https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Digital-Edition-Game-Console-825-GB-CFI-2118-B01-310042", "max_price": 19000},
     {"store": "Power Buy",  "model": "PS5 Slim Disc",    "url": "https://www.powerbuy.co.th/th/product/SONY-PlayStation-5-PS5-Ultra-HD-Blu-ray-Game-Console-1-TB-CFI-2118-A01-310040", "max_price": 21000},
     {"store": "Banana",     "model": "PS5 Slim Digital", "url": "https://www.bnn.in.th/th/p/gaming-gear/console/playstation-0/sony-playstation-5-slim-digital-edition-4948872415903_zgkkyq", "max_price": 19000},
